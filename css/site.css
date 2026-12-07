@@ -125,6 +125,11 @@ footer,
 .contact-information {
     background-color: var(--surface);
     color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 32px;
+    box-sizing: border-box;
+    min-width: 0;
 }
 
 section:nth-of-type(even) {
@@ -748,11 +753,28 @@ nav a {
 }
 
 .contact-information h2 {
-    margin: 15px 0;
+    margin-top: 12px;
+    margin-bottom: 12px;
 }
 
 .contact-information > p {
-    margin-bottom: 35px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+@media (max-width: 767px) {
+    .contact-information {
+        padding: 24px 20px;
+    }
+}
+
+.contact-item h3 {
+    margin-top: 0;
+    margin-bottom: 6px;
+}
+
+.contact-item p {
+    margin-top: 0;
 }
 
 .contact-item {
@@ -796,8 +818,10 @@ nav a {
 }
 
 .fictional-note {
-    font-size: 12px;
-    margin-top: 25px;
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-size: 0.85rem;
 }
 
 /* FORMULARIO */
@@ -1259,5 +1283,34 @@ nav a {
 @media (min-width: 768px) {
     .packages-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Corrección del espacio interno de la tarjeta Conectemos */
+.contact-layout > .contact-information {
+    padding: 32px 40px;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+/* Separación del encabezado */
+.contact-information > .eyebrow {
+    display: block;
+    margin-bottom: 18px;
+}
+
+.contact-information > h2 {
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+.contact-information > p {
+    line-height: 1.7;
+}
+
+/* Ajuste para pantallas pequeñas */
+@media (max-width: 767px) {
+    .contact-layout > .contact-information {
+        padding: 24px 20px;
     }
 }
