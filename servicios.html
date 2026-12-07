@@ -1,77 +1,443 @@
 <!DOCTYPE html>
+
 <html lang="es">
-<head>
+
+<head>     
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description" content="Conoce los servicios de identidad, experiencias web, reservas y campañas de ViceWave Studio.">
-    
+
     <title>Servicios | ViceWave Studio</title>
 
+    <!-- CSS personalizado -->
     <link rel="stylesheet" href="css/site.css">
 
+    <!-- Tailwind CSS 4.1.18 -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.18"></script>
 
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
 
-    <header>
-        <nav>
-            <a href="index.html">ViceWave Studio</a>
+    <!-- ENCABEZADO -->
+    <header class="site-header">
 
-            <div>
+        <nav class="main-nav">
+
+            <a href="index.html" class="brand">
+                ViceWave Studio
+            </a>
+
+            <div class="nav-links">
+
                 <a href="index.html">Inicio</a>
-                <a href="servicios.html" aria-current="page">Servicios</a>
+
+                <a href="servicios.html" aria-current="page">
+                    Servicios
+                </a>
+
                 <a href="contacto.html">Contacto</a>
+
             </div>
+
         </nav>
+
     </header>
+
 
     <main>
 
-        <section>
-            <h1>De la identidad a la reserva</h1>
+        <!-- PORTADA DE SERVICIOS -->
+        <section class="services-hero">
+
+            <div class="services-hero-content">
+
+                <span class="eyebrow">
+                    DISEÑO Y TECNOLOGÍA PARA NEGOCIOS COSTEROS
+                </span>
+
+                <h1>
+                    De la identidad
+                    <em>a la reserva</em>
+                </h1>
+
+                <p class=""text-base>
+                    Cuatro formas de mejorar cómo la gente encuentra
+                    tu negocio, entiende qué ofreces y decide visitarte.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- SERVICIOS PARA NEGOCIOS COSTEROS -->
+        <section class="services-detail-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    LO QUE PODEMOS HACER POR TI
+                </span>
+
+                <h2 class="font-bold tracking-tight">
+                    Servicios para negocios costeros
+                </h2>
+
+                <p>
+                    Soluciones para mejorar cómo las personas
+                    descubren, conocen y visitan tu negocio.
+                </p>
+
+            </div>
+
+
+            <div class="services-detail-grid">
+
+
+                <!-- SERVICIO 1 -->
+                <article class="service-detail-card">
+
+                    <span class="service-number">01</span>
+
+                    <h3>Branding e identidad</h3>
+
+                    <p class="service-summary">
+                        Identidad visual y tono para que tu marca
+                        se reconozca en la calle y en pantalla.
+                    </p>
+
+                    <div class="service-scope">
+
+                        <h4>Alcance</h4>
+
+                        <p>
+                            Define colores, tipografía y voz
+                            para construir una identidad visual
+                            coherente con la personalidad del negocio.
+                        </p>
+
+                    </div>
+
+                    <div class="service-benefits">
+
+                        <h4>Beneficios</h4>
+
+                        <ul>
+                            <li>Identidad consistente.</li>
+                            <li>Piezas fáciles de reutilizar.</li>
+                        </ul>
+
+                    </div>
+
+                    <div class="service-case">
+
+                        <h4>Ejemplo de aplicación</h4>
+
+                        <p>
+                            Un restaurante aplica el mismo sistema
+                            en la carta, la señalización y las plantillas.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SERVICIO 2 -->
+                <article class="service-detail-card">
+
+                    <span class="service-number">02</span>
+
+                    <h3>Experiencias web</h3>
+
+                    <p class="service-summary">
+                        Sitios para consultar una carta, conocer
+                        un hotel o elegir qué hacer el fin de semana.
+                    </p>
+
+                    <div class="service-scope">
+
+                        <h4>Alcance</h4>
+
+                        <p>
+                            Organiza el contenido y facilita
+                            las consultas desde dispositivos móviles.
+                        </p>
+
+                    </div>
+
+                    <div class="service-benefits">
+
+                        <h4>Beneficios</h4>
+
+                        <ul>
+                            <li>Lectura cómoda.</li>
+                            <li>Acceso claro a las consultas.</li>
+                        </ul>
+
+                    </div>
+
+                    <div class="service-case">
+
+                        <h4>Ejemplo de aplicación</h4>
+
+                        <p>
+                            Un hotel boutique muestra habitaciones,
+                            tarifas de referencia y cómo llegar.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SERVICIO 3 -->
+                <article class="service-detail-card">
+
+                    <span class="service-number">03</span>
+
+                    <h3>Sistemas de reservas</h3>
+
+                    <p class="service-summary">
+                        Flujos para encontrar fechas, elegir cupos
+                        y pedir una mesa o una habitación.
+                    </p>
+
+                    <div class="service-scope">
+
+                        <h4>Alcance</h4>
+
+                        <p>
+                            Presenta fechas, horarios y cupos
+                            para facilitar la consulta de disponibilidad.
+                        </p>
+
+                    </div>
+
+                    <div class="service-benefits">
+
+                        <h4>Beneficios</h4>
+
+                        <ul>
+                            <li>Menos pasos para consultar.</li>
+                            <li>Disponibilidad clara.</li>
+                        </ul>
+
+                    </div>
+
+                    <div class="service-case">
+
+                        <h4>Ejemplo de aplicación</h4>
+
+                        <p>
+                            Un club de playa muestra su capacidad
+                            antes de pedir los datos del visitante.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SERVICIO 4 -->
+                <article class="service-detail-card">
+
+                    <span class="service-number">04</span>
+
+                    <h3>Campañas y crecimiento</h3>
+
+                    <p class="service-summary">
+                        Piezas de lanzamiento para presentar
+                        una temporada, un evento o una apertura.
+                    </p>
+
+                    <div class="service-scope">
+
+                        <h4>Alcance</h4>
+
+                        <p>
+                            Conecta las publicaciones con una página
+                            del evento y organiza la información
+                            para cada canal.
+                        </p>
+
+                    </div>
+
+                    <div class="service-benefits">
+
+                        <h4>Beneficios</h4>
+
+                        <ul>
+                            <li>Información vigente.</li>
+                            <li>Piezas adaptadas a cada canal.</li>
+                        </ul>
+
+                    </div>
+
+                    <div class="service-case">
+
+                        <h4>Ejemplo de aplicación</h4>
+
+                        <p>
+                            Un festival reúne cartelera, horarios
+                            y entradas en una misma experiencia digital.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- CÓMO TRABAJAMOS -->
+        <section class="process-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    NUESTRA METODOLOGÍA
+                </span>
+
+                <h2>Cómo trabajamos</h2>
+
+                <p>
+                    Transformamos las ideas en experiencias
+                    digitales mediante un proceso organizado.
+                </p>
+
+            </div>
+
+
+            <div class="process-grid">
+
+
+                <!-- PASO 1 -->
+                <article class="process-card">
+
+                    <span class="process-number">01</span>
+
+                    <h3>Descubrimiento</h3>
+
+                    <p>
+                        Revisa qué busca el público y dónde
+                        se le dificulta llegar o reservar.
+                    </p>
+
+                </article>
+
+
+                <!-- PASO 2 -->
+                <article class="process-card">
+
+                    <span class="process-number">02</span>
+
+                    <h3>Dirección creativa</h3>
+
+                    <p>
+                        Propón una identidad y define
+                        qué piezas necesita el proyecto.
+                    </p>
+
+                </article>
+
+
+                <!-- PASO 3 -->
+                <article class="process-card">
+
+                    <span class="process-number">03</span>
+
+                    <h3>Desarrollo</h3>
+
+                    <p>
+                        Construye las piezas y prueba
+                        los recorridos en móvil y escritorio.
+                    </p>
+
+                </article>
+
+
+                <!-- PASO 4 -->
+                <article class="process-card">
+
+                    <span class="process-number">04</span>
+
+                    <h3>Lanzamiento</h3>
+
+                    <p>
+                        Publica, revisa enlaces y entrega
+                        los archivos acordados.
+                    </p>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- CIERRE -->
+        <section class="services-closing">
+
+            <h2>
+                Cuéntanos qué necesitas construir
+            </h2>
 
             <p>
-                Cuatro formas de mejorar cómo la gente encuentra
-                tu negocio, entiende qué ofreces y decide visitarte.
+                Conversemos sobre las necesidades de tu negocio
+                y encontremos el camino para llevarlo más lejos.
             </p>
-        </section>
 
-        <section>
-            <h2>Servicios para negocios costeros</h2>
-
-            <!-- Aquí irán las cuatro tarjetas -->
-        </section>
-
-        <section>
-            <h2>Cómo trabajamos</h2>
-
-            <!-- Aquí irán los cuatro pasos -->
-        </section>
-
-        <section>
-            <h2>Cuéntanos qué necesitas construir</h2>
-
-            <a href="contacto.html#formulario">
+            <a href="contacto.html#formulario" class="btn-primary">
                 Abrir el formulario
             </a>
+
         </section>
 
     </main>
 
-    <footer>
-        <p>ViceWave Studio · Estudio ficticio</p>
 
-        <a href="index.html">Inicio</a>
-        <a href="servicios.html">Servicios</a>
-        <a href="contacto.html">Contacto</a>
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <a href="index.html" class="brand">
+                ViceWave Studio
+            </a>
+
+            <p>
+                Estudio ficticio · Diseño y tecnología para negocios costeros.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="index.html">Inicio</a>
+
+                <a href="servicios.html" aria-current="page">
+                    Servicios
+                </a>
+
+                <a href="contacto.html">Contacto</a>
+
+            </div>
+
+        </div>
+
     </footer>
 
 </body>
+
 </html>

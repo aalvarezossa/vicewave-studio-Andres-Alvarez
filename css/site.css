@@ -408,3 +408,236 @@ nav a {
     }
 
 }
+
+/* =================================
+   PÁGINA DE SERVICIOS
+================================= */
+
+/* PORTADA */
+
+.services-hero {
+    padding: 100px 6%;
+
+    background: linear-gradient(
+        120deg,
+        var(--bg),
+        var(--tint),
+        var(--surface)
+    );
+}
+
+.services-hero-content {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.services-hero h1 {
+    max-width: 800px;
+    margin: 20px 0;
+}
+
+.services-hero h1 em {
+    display: block;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    color: var(--accent);
+}
+
+/* TARJETAS DETALLADAS DE SERVICIOS */
+
+.services-detail-section {
+    padding: 80px 6%;
+    background-color: var(--bg);
+}
+
+.services-detail-grid {
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+.service-detail-card {
+    padding: 30px;
+
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    transition: transform 0.2s ease;
+}
+
+.service-detail-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-number {
+    color: var(--accent);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.service-detail-card h3 {
+    font-size: 30px;
+    margin: 0;
+}
+
+.service-summary {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+.service-detail-card h4 {
+    font-size: 16px;
+    color: var(--text);
+    margin-bottom: 8px;
+}
+
+.service-detail-card p,
+.service-detail-card li {
+    color: var(--muted);
+}
+
+.service-detail-card ul {
+    padding-left: 22px;
+}
+
+.service-detail-card li {
+    margin-bottom: 6px;
+}
+
+.service-scope,
+.service-benefits,
+.service-case {
+    border-top: 1px solid var(--line);
+    padding-top: 15px;
+}
+
+/* PROCESO DE TRABAJO */
+
+.process-section {
+    padding: 80px 6%;
+    background-color: var(--tint);
+}
+
+.process-grid {
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.process-card {
+    padding: 25px;
+
+    border-top: 3px solid var(--accent);
+    background-color: var(--surface);
+    border-radius: 0 0 16px 16px;
+}
+
+.process-number {
+    color: var(--accent);
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-style: italic;
+}
+
+.process-card h3 {
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+/* CIERRE DE SERVICIOS */
+
+.services-closing {
+    padding: 80px 6%;
+    text-align: center;
+    background-color: var(--surface);
+}
+
+.services-closing h2 {
+    max-width: 700px;
+    margin: 0 auto 20px;
+}
+
+.services-closing p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+
+/* PIE DE PÁGINA */
+
+.site-footer {
+    background-color: var(--surface);
+    border-top: 1px solid var(--line);
+    padding: 35px 6%;
+}
+
+.footer-content {
+    max-width: 1250px;
+    margin: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: var(--accent);
+}
+
+.brand {
+    color: var(--text);
+    font-weight: 800;
+    text-decoration: none;
+}
+
+/* RESPONSIVE SERVICIOS */
+
+@media (min-width: 768px) {
+
+    .services-detail-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (min-width: 1024px) {
+
+    .services-detail-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+}
