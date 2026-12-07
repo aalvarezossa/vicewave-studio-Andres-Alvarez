@@ -1,44 +1,478 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Conversemos sobre tu próximo proyecto digital con ViceWave Studio.">    <title>Contacto | ViceWave Studio</title>
+    <meta name="description" content="Conversemos sobre tu próximo proyecto digital con ViceWave Studio.">
 
+    <title>Contacto | ViceWave Studio</title>
+
+    <!-- CSS personalizado -->
     <link rel="stylesheet" href="css/site.css">
 
+    <!-- Tailwind CSS 4.1.18 -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.18"></script>
 
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
 
-    <header>
-        <nav>
-            <a href="index.html">ViceWave Studio</a>
+    <!-- ENCABEZADO -->
+    <header class="site-header">
 
-            <div>
+        <nav class="main-nav">
+
+            <a href="index.html" class="brand">
+                ViceWave Studio
+            </a>
+
+            <div class="nav-links">
+
                 <a href="index.html">Inicio</a>
+
                 <a href="servicios.html">Servicios</a>
-                <a href="contacto.html" aria-current="page">Contacto</a>
+
+                <a href="contacto.html" aria-current="page">
+                    Contacto
+                </a>
+
             </div>
+
         </nav>
+
     </header>
 
-    
 
-    <footer>
-        <p>ViceWave Studio · Estudio ficticio</p>
+    <main>
 
-        <a href="index.html">Inicio</a>
-        <a href="servicios.html">Servicios</a>
-        <a href="contacto.html">Contacto</a>
+        <!-- PORTADA -->
+        <section class="contact-hero">
+
+            <div class="contact-hero-content">
+
+                <span class="eyebrow">
+                    HAGAMOS ALGO INCREÍBLE
+                </span>
+
+                <h1>Hablemos de tu proyecto</h1>
+
+                <p>
+                    Cuéntanos qué tipo de negocio tienes y qué te gustaría
+                    que tus visitantes pudieran hacer en línea.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMACIÓN Y FORMULARIO -->
+        <section class="contact-section">
+
+            <div class="contact-layout">
+
+                <!-- INFORMACIÓN DE CONTACTO -->
+                <aside class="contact-information">
+
+                    <span class="eyebrow">
+                        ESTAMOS PARA ESCUCHARTE
+                    </span>
+
+                    <h2>Conectemos</h2>
+
+                    <p>
+                        Queremos conocer tu negocio, tus ideas
+                        y los objetivos que quieres alcanzar.
+                    </p>
+
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon" aria-hidden="true">
+                            ✉
+                        </span>
+
+                        <div>
+                            <h3>Correo electrónico</h3>
+
+                            <a href="mailto:hola@vicewavestudio.example">
+                                hola@vicewavestudio.example
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon" aria-hidden="true">
+                            ☎
+                        </span>
+
+                        <div>
+                            <h3>Teléfono</h3>
+
+                            <a href="tel:+13055550188">
+                                +1 (305) 555-0188
+                            </a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon" aria-hidden="true">
+                            📍
+                        </span>
+
+                        <div>
+                            <h3>Ubicación</h3>
+
+                            <p>
+                                Ocean Drive, Miami
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="contact-item">
+
+                        <span class="contact-icon" aria-hidden="true">
+                            ◷
+                        </span>
+
+                        <div>
+                            <h3>Horario de atención</h3>
+
+                            <p>
+                                Lunes a viernes<br>
+                                9:00 a. m. a 5:00 p. m.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <p class="fictional-note">
+                        * Datos de contacto ficticios para esta prueba.
+                    </p>
+
+                </aside>
+
+
+                <!-- FORMULARIO -->
+                <div class="contact-form-container">
+
+                    <div class="form-heading">
+
+                        <span class="eyebrow">
+                            CUÉNTANOS TU IDEA
+                        </span>
+
+                        <h2>Empecemos a conversar</h2>
+
+                        <p>
+                            Completa los siguientes campos.
+                            Todos son obligatorios.
+                        </p>
+
+                    </div>
+
+
+                    <form
+                        id="formulario"
+                        action="contacto.html#formulario"
+                        method="post"
+                    >
+
+                        <!-- NOMBRE -->
+                        <div class="form-group">
+
+                            <label for="nombre">
+                                Nombre
+                            </label>
+
+                            <input
+                                type="text"
+                                id="nombre"
+                                name="nombre"
+                                placeholder="Tu nombre"
+                                autocomplete="name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- CORREO -->
+                        <div class="form-group">
+
+                            <label for="email">
+                                Correo electrónico
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="persona@example.com"
+                                aria-describedby="ayuda-email"
+                                autocomplete="email"
+                                required
+                            >
+
+                            <small id="ayuda-email">
+                                Ejemplo válido: persona@example.com
+                            </small>
+
+                        </div>
+
+
+                        <!-- TIPO DE NEGOCIO -->
+                        <div class="form-group">
+
+                            <label for="negocio">
+                                Tipo de negocio
+                            </label>
+
+                            <select
+                                id="negocio"
+                                name="negocio"
+                                required
+                            >
+
+                                <option value="">
+                                    Selecciona una opción
+                                </option>
+
+                                <option value="restaurante">
+                                    Restaurante o rooftop
+                                </option>
+
+                                <option value="club">
+                                    Club de playa
+                                </option>
+
+                                <option value="hotel">
+                                    Hotel
+                                </option>
+
+                                <option value="evento">
+                                    Evento
+                                </option>
+
+                                <option value="otro">
+                                    Otro
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- SERVICIO -->
+                        <div class="form-group">
+
+                            <label for="servicio">
+                                Servicio de interés
+                            </label>
+
+                            <select
+                                id="servicio"
+                                name="servicio"
+                                required
+                            >
+
+                                <option value="">
+                                    Selecciona una opción
+                                </option>
+
+                                <option value="branding">
+                                    Branding e identidad
+                                </option>
+
+                                <option value="web">
+                                    Experiencias web
+                                </option>
+
+                                <option value="reservas">
+                                    Sistemas de reservas
+                                </option>
+
+                                <option value="campanas">
+                                    Campañas y crecimiento
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- MENSAJE -->
+                        <div class="form-group">
+
+                            <label for="mensaje">
+                                Mensaje
+                            </label>
+
+                            <textarea
+                                id="mensaje"
+                                name="mensaje"
+                                rows="5"
+                                placeholder="¿Qué quieres mejorar y cuándo te gustaría empezar?"
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- BOTÓN -->
+                        <button
+                            type="submit"
+                            class="btn-primary form-submit"
+                        >
+                            Comprobar formulario
+                        </button>
+
+
+                        <p class="form-disclaimer">
+                            Formulario demostrativo. Los datos no se
+                            almacenan ni se envían a un servicio externo.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PREGUNTAS FRECUENTES -->
+        <section class="faq-section">
+
+            <div class="section-heading">
+
+                <span class="eyebrow">
+                    RESOLVEMOS TUS DUDAS
+                </span>
+
+                <h2>Preguntas frecuentes</h2>
+
+                <p>
+                    Algunas respuestas para que conozcas
+                    mejor nuestra forma de trabajar.
+                </p>
+
+            </div>
+
+
+            <div class="faq-container">
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        ¿Con qué negocios trabajan?
+                    </summary>
+
+                    <p>
+                        Con restaurantes, clubes de playa, hoteles boutique
+                        y equipos que organizan eventos en la costa.
+                    </p>
+
+                </details>
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        ¿Puedo contratar un solo servicio?
+                    </summary>
+
+                    <p>
+                        Sí. Podemos trabajar solo en tu identidad,
+                        tu web, el recorrido de reservas o una campaña.
+                    </p>
+
+                </details>
+
+
+                <details class="faq-item">
+
+                    <summary>
+                        ¿Cuánto tarda un proyecto?
+                    </summary>
+
+                    <p>
+                        El plazo depende de las piezas que necesites.
+                        Después de revisar el alcance, acordamos
+                        las fechas de cada etapa.
+                    </p>
+
+                </details>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- CIERRE -->
+        <section class="contact-closing">
+
+            <h2>
+                Tu próxima gran idea puede empezar aquí.
+            </h2>
+
+            <a href="index.html" class="btn-secondary">
+                Volver al inicio
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <a href="index.html" class="brand">
+                ViceWave Studio
+            </a>
+
+            <p>
+                Estudio ficticio · Diseño y tecnología para negocios costeros.
+            </p>
+
+            <div class="footer-links">
+
+                <a href="index.html">Inicio</a>
+
+                <a href="servicios.html">Servicios</a>
+
+                <a href="contacto.html" aria-current="page">
+                    Contacto
+                </a>
+
+            </div>
+
+        </div>
+
     </footer>
 
 </body>
+
 </html>
