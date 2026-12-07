@@ -35,16 +35,20 @@
             </a>
 
             <div class="nav-links">
-
                 <a href="index.html">Inicio</a>
-
                 <a href="servicios.html">Servicios</a>
-
-                <a href="contacto.html" aria-current="page">
-                    Contacto
-                </a>
-
+                <a href="contacto.html" aria-current="page">Contacto</a>
             </div>
+
+            <details class="mobile-menu">
+                <summary aria-label="Abrir menú de navegación">Menú</summary>
+
+                <div class="mobile-menu-links">
+                    <a href="index.html">Inicio</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="contacto.html" aria-current="page">Contacto</a>
+                </div>
+            </details>
 
         </nav>
 
@@ -193,162 +197,81 @@
                         action="contacto.html#formulario"
                         method="post"
                     >
-
-                        <!-- NOMBRE -->
                         <div class="form-group">
-
-                            <label for="nombre">
-                                Nombre
-                            </label>
+                            <label for="nombre">Nombre</label>
 
                             <input
                                 type="text"
                                 id="nombre"
                                 name="nombre"
-                                placeholder="Tu nombre"
                                 autocomplete="name"
                                 required
                             >
-
                         </div>
 
-
-                        <!-- CORREO -->
                         <div class="form-group">
-
-                            <label for="email">
-                                Correo electrónico
-                            </label>
+                            <label for="correo">Correo electrónico</label>
 
                             <input
                                 type="email"
-                                id="email"
-                                name="email"
-                                placeholder="persona@example.com"
-                                aria-describedby="ayuda-email"
+                                id="correo"
+                                name="correo"
                                 autocomplete="email"
+                                placeholder="persona@example.com"
+                                aria-describedby="ayuda-correo"
                                 required
                             >
 
-                            <small id="ayuda-email">
-                                Ejemplo válido: persona@example.com
+                            <small id="ayuda-correo">
+                                Ejemplo: persona@example.com
                             </small>
-
                         </div>
 
-
-                        <!-- TIPO DE NEGOCIO -->
                         <div class="form-group">
+                            <label for="negocio">Tipo de negocio</label>
 
-                            <label for="negocio">
-                                Tipo de negocio
-                            </label>
-
-                            <select
-                                id="negocio"
-                                name="negocio"
-                                required
-                            >
-
-                                <option value="">
-                                    Selecciona una opción
-                                </option>
-
-                                <option value="restaurante">
-                                    Restaurante o rooftop
-                                </option>
-
-                                <option value="club">
-                                    Club de playa
-                                </option>
-
-                                <option value="hotel">
-                                    Hotel
-                                </option>
-
-                                <option value="evento">
-                                    Evento
-                                </option>
-
-                                <option value="otro">
-                                    Otro
-                                </option>
-
+                            <select id="negocio" name="negocio" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="restaurante">Restaurante o rooftop</option>
+                                <option value="club">Club de playa</option>
+                                <option value="hotel">Hotel</option>
+                                <option value="evento">Evento</option>
+                                <option value="otro">Otro</option>
                             </select>
-
                         </div>
 
-
-                        <!-- SERVICIO -->
                         <div class="form-group">
+                            <label for="servicio">Servicio de interés</label>
 
-                            <label for="servicio">
-                                Servicio de interés
-                            </label>
-
-                            <select
-                                id="servicio"
-                                name="servicio"
-                                required
-                            >
-
-                                <option value="">
-                                    Selecciona una opción
-                                </option>
-
-                                <option value="branding">
-                                    Branding e identidad
-                                </option>
-
-                                <option value="web">
-                                    Experiencias web
-                                </option>
-
-                                <option value="reservas">
-                                    Sistemas de reservas
-                                </option>
-
-                                <option value="campanas">
-                                    Campañas y crecimiento
-                                </option>
-
+                            <select id="servicio" name="servicio" required>
+                                <option value="">Selecciona una opción</option>
+                                <option value="branding">Branding e identidad</option>
+                                <option value="web">Experiencias web</option>
+                                <option value="reservas">Sistemas de reservas</option>
+                                <option value="campanas">Campañas y crecimiento</option>
                             </select>
-
                         </div>
 
-
-                        <!-- MENSAJE -->
                         <div class="form-group">
-
-                            <label for="mensaje">
-                                Mensaje
-                            </label>
+                            <label for="mensaje">Mensaje</label>
 
                             <textarea
                                 id="mensaje"
                                 name="mensaje"
                                 rows="5"
-                                placeholder="¿Qué quieres mejorar y cuándo te gustaría empezar?"
+                                placeholder="¿Qué te gustaría mejorar y cuándo te gustaría empezar?"
                                 required
                             ></textarea>
-
                         </div>
 
-
-                        <!-- BOTÓN -->
-                        <button
-                            type="submit"
-                            class="btn-primary form-submit"
-                        >
+                        <button type="submit" class="btn-primary">
                             Comprobar formulario
                         </button>
 
-
                         <p class="form-disclaimer">
-                            Formulario demostrativo. Los datos no se
-                            almacenan ni se envían a un servicio externo.
+                            Formulario de demostración. Los datos no se almacenan
+                            ni se confirma el envío.
                         </p>
-
                     </form>
 
                 </div>
@@ -360,71 +283,37 @@
 
         <!-- PREGUNTAS FRECUENTES -->
         <section class="faq-section">
-
             <div class="section-heading">
-
-                <span class="eyebrow">
-                    RESOLVEMOS TUS DUDAS
-                </span>
-
+                <p class="eyebrow">Resolvemos tus dudas</p>
                 <h2>Preguntas frecuentes</h2>
-
-                <p>
-                    Algunas respuestas para que conozcas
-                    mejor nuestra forma de trabajar.
-                </p>
-
             </div>
 
-
             <div class="faq-container">
-
-
                 <details class="faq-item">
-
-                    <summary>
-                        ¿Con qué negocios trabajan?
-                    </summary>
-
+                    <summary>¿Con qué negocios trabajan?</summary>
                     <p>
                         Con restaurantes, clubes de playa, hoteles boutique
                         y equipos que organizan eventos en la costa.
                     </p>
-
                 </details>
 
-
                 <details class="faq-item">
-
-                    <summary>
-                        ¿Puedo contratar un solo servicio?
-                    </summary>
-
+                    <summary>¿Puedo contratar un solo servicio?</summary>
                     <p>
-                        Sí. Podemos trabajar solo en tu identidad,
-                        tu web, el recorrido de reservas o una campaña.
+                        Sí. Podemos trabajar solo en tu identidad, tu web,
+                        el recorrido de reservas o una campaña.
                     </p>
-
                 </details>
 
-
                 <details class="faq-item">
-
-                    <summary>
-                        ¿Cuánto tarda un proyecto?
-                    </summary>
-
+                    <summary>¿Cuánto tarda un proyecto?</summary>
                     <p>
                         El plazo depende de las piezas que necesites.
-                        Después de revisar el alcance, acordamos
-                        las fechas de cada etapa.
+                        Después de revisar el alcance, acordamos las fechas
+                        de cada etapa.
                     </p>
-
                 </details>
-
-
             </div>
-
         </section>
 
 

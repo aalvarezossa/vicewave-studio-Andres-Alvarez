@@ -20,81 +20,125 @@
 
 <body>
 
-    <header>
-        <nav>
-            <a href="index.html">ViceWave Studio</a>
+    <!-- ENCABEZADO -->
+    <header class="site-header">
 
-            <div>
+        <nav class="main-nav">
+
+            <a href="index.html" class="brand">
+                ViceWave Studio
+            </a>
+
+            <div class="nav-links">
                 <a href="index.html" aria-current="page">Inicio</a>
                 <a href="servicios.html">Servicios</a>
                 <a href="contacto.html">Contacto</a>
             </div>
+
+            <details class="mobile-menu">
+                <summary aria-label="Abrir menú de navegación">Menú</summary>
+
+                <div class="mobile-menu-links">
+                    <a href="index.html" aria-current="page">Inicio</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="contacto.html">Contacto</a>
+                </div>
+            </details>
+
         </nav>
+
     </header>
 
     <main>
 
-        <section>
-            <h1>Experiencias digitales con alma de costa</h1>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">Diseño digital · Costa</p>
 
-            <p>
-                Diseñamos marcas, sitios web y recorridos de reserva
-                para restaurantes, clubes de playa, hoteles y eventos.
-            </p>
+                <h1>
+                    Experiencias digitales
+                    <em>con alma de costa</em>
+                </h1>
 
-            <a href="contacto.html#formulario">
-                Hablemos de tu proyecto
-            </a>
+                <p>
+                    Diseñamos marcas, sitios web y recorridos de reserva
+                    para restaurantes, clubes de playa, hoteles y eventos.
+                </p>
 
-            <a href="#proyectos">
-                Ver proyectos
-            </a>
-        </section>
+                <div class="hero-actions">
+                    <a href="contacto.html#formulario" class="btn-primary">
+                        Hablemos de tu proyecto
+                    </a>
 
-        <section class="services-section">
-
-            <h2>Qué hacemos</h2>
-
-            <div class="services-grid">
-
-                <article class="card">
-                    <h3>Branding e identidad</h3>
-                    <p>
-                        Identidad visual y tono para que tu marca
-                        se reconozca en la calle y en pantalla.
-                    </p>
-                </article>
-
-                <article class="card">
-                    <h3>Experiencias web</h3>
-                    <p>
-                        Sitios para consultar una carta, conocer
-                        un hotel o elegir qué hacer el fin de semana.
-                    </p>
-                </article>
-
-                <article class="card">
-                    <h3>Sistemas de reservas</h3>
-                    <p>
-                        Flujos para encontrar fechas, elegir cupos
-                        y pedir una mesa o una habitación.
-                    </p>
-                </article>
-
-                <article class="card">
-                    <h3>Campañas y crecimiento</h3>
-                    <p>
-                        Piezas de lanzamiento para presentar
-                        una temporada, un evento o una apertura.
-                    </p>
-                </article>
-
+                    <a href="#proyectos" class="btn-secondary">
+                        Ver proyectos
+                    </a>
+                </div>
             </div>
 
-            <a href="servicios.html" class="btn-primary">
-                Ver los servicios
-            </a>
+            <div class="hero-image">
+                <img
+                    src="assets/portada.png"
+                    alt="Vista costera que inspira el estilo visual de ViceWave Studio"
+                    width="900"
+                    height="700"
+                >
+            </div>
+        </section>
 
+        <section class="services-preview section-padding" id="servicios">
+            <div class="section-heading">
+                <p class="eyebrow">Qué hacemos</p>
+                <h2>Ideas que conectan lugares con personas</h2>
+                <p>
+                    Creamos herramientas digitales para que cada negocio
+                    pueda mostrar lo que lo hace especial.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <article class="card">
+                    <span class="service-number">01</span>
+                    <h3>Branding e identidad</h3>
+                    <p>
+                        Identidad visual y tono para que tu marca se
+                        reconozca en la calle y en pantalla.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <span class="service-number">02</span>
+                    <h3>Experiencias web</h3>
+                    <p>
+                        Sitios para consultar una carta, conocer un hotel
+                        o elegir qué hacer el fin de semana.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <span class="service-number">03</span>
+                    <h3>Sistemas de reservas</h3>
+                    <p>
+                        Flujos para encontrar fechas, elegir cupos y pedir
+                        una mesa o una habitación.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <span class="service-number">04</span>
+                    <h3>Campañas y crecimiento</h3>
+                    <p>
+                        Piezas de lanzamiento para presentar una
+                        temporada, un evento o una apertura.
+                    </p>
+                </article>
+            </div>
+
+            <div class="section-action">
+                <a href="servicios.html" class="btn-primary">
+                    Ver los servicios
+                </a>
+            </div>
         </section>
 
         <!-- SECCIÓN: DE LA CALLE A LA PANTALLA -->
