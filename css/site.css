@@ -1,0 +1,410 @@
+/* Paleta de colores */
+:root {
+    color-scheme: light;
+
+    --bg: #FBF3EC;
+    --surface: #FFFAF6;
+    --tint: #F2E6E9;
+
+    --text: #27192C;
+    --muted: #604D61;
+
+    --line: #DECBD4;
+    --control: #9B7C94;
+
+    --accent: #922055;
+    --mint: #165E59;
+
+    --action-bg: #922055;
+    --action-text: #FFF9F5;
+
+    --focus: #6D1769;
+    --invalid: #A32044;
+}
+
+
+/* Configurar tema oscuro */
+@media (prefers-color-scheme: dark) {  /*prefers-color-scheme detecta si el usuario tiene configurado el modo claro u oscuro en su sistema operativo */
+
+    :root {
+        color-scheme: dark;
+
+        --bg: #150F20;
+        --surface: #21172C;
+        --tint: #1C1427;
+
+        --text: #FFF2EA;
+        --muted: #D5C4D5;
+
+        --line: #45334D;
+        --control: #917C97;
+
+        --accent: #FFABD0;
+        --mint: #8AECE3;
+
+        --action-bg: #FFABD0;
+        --action-text: #311629;
+
+        --focus: #8AECE3;
+        --invalid: #FF9BA7;
+    }
+
+}
+
+
+/* Estilos generales */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+h1 {
+    font-size: clamp(2.8rem, 6vw, 5rem); /* La propiedad clamp() permite que el tamaño de un elemento se adapte al espacio disponible. */
+}
+
+h2 {
+    font-size: 2.5rem;
+}
+
+p {
+    color: var(--muted);
+}
+
+a {
+    color: var(--accent);
+}
+
+button, a, input, select, textarea {
+    font: inherit;
+}
+
+:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 4px;
+}
+
+
+/* Encabezado con flexbox para distribuir el navegador */
+header {
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--line);
+}
+
+nav {
+    max-width: 1320px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+nav div {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Botones */
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 24px;
+
+    background-color: var(--action-bg);
+    color: var(--action-text);
+
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 24px;
+
+    border: 1px solid var(--control);
+    border-radius: 50px;
+    color: var(--text);
+    text-decoration: none;
+}
+
+
+/* Sección ¿Qué hacemos? */
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+/* ==============================
+   SECCIÓN DE LA CALLE A LA PANTALLA
+================================= */
+
+.about-section {
+    padding: 80px 6%;
+    background-color: var(--tint);
+}
+
+.about-content {
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.eyebrow {
+    color: var(--mint);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.about-content h2 {
+    margin: 15px 0 25px;
+}
+
+.about-content p {
+    max-width: 750px;
+    margin-bottom: 15px;
+}
+
+/* MÉTRICAS */
+
+.metrics-grid {
+    max-width: 1200px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.metric-card {
+    padding: 25px;
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.metric-card strong {
+    color: var(--accent);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 42px;
+}
+
+.metric-card span {
+    color: var(--muted);
+}
+
+.metrics-note {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* ==============================
+   PROYECTOS
+================================= */
+
+.projects-section {
+    padding: 80px 6%;
+    background-color: var(--bg);
+}
+
+.section-heading {
+    max-width: 800px;
+    margin: 0 auto 35px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.project-card {
+    overflow: hidden;
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+}
+
+.project-cover {
+    min-height: 220px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 20px;
+}
+
+.project-cover h3 {
+    font-size: 48px;
+    color: white;
+    line-height: 0.95;
+}
+
+.ocean {
+    background: linear-gradient(135deg, #21104d, #7344a0);
+}
+
+.bahia {
+    background: linear-gradient(135deg, #f7c6a3, #e98a65);
+}
+
+.bahia h3 {
+    color: #351b29;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+.coast {
+    background: linear-gradient(135deg, #390c36, #a52c68);
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-info h3 {
+    font-size: 22px;
+}
+
+/* ==============================
+   TESTIMONIOS
+================================= */
+
+.testimonials {
+    margin-top: 90px;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.testimonial-card {
+    padding: 30px;
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+}
+
+.testimonial-card blockquote {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 18px;
+    margin: 0 0 25px;
+}
+
+.testimonial-card p {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.testimonial-card strong {
+    color: var(--accent);
+}
+
+.testimonial-card span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* ==============================
+   CIERRE
+================================= */
+
+.closing-section {
+    padding: 80px 6%;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        var(--tint),
+        var(--surface)
+    );
+}
+
+.closing-section h2 {
+    max-width: 750px;
+    margin: 0 auto 30px;
+}
+
+/* ==============================
+   RESPONSIVE
+================================= */
+
+/*  Las métricas pasan de 2 a 4 columnas.
+    Los proyectos pasan de 1 a 2 y luego a 3 columnas.
+    Los testimonios pasan de 1 a 2 columnas. */
+
+@media (min-width: 768px) {
+
+    .metrics-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (min-width: 1024px) {
+
+    .projects-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
